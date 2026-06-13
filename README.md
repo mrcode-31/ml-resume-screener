@@ -44,7 +44,6 @@ python src/data_fetcher.py
 # Train the ML models (TF-IDF, PCA, K-Means, Random Forest)
 python src/train_models.py
 ```
-*(Note: Training usually takes less than 10 seconds. You only need to run these commands once!)*
 
 ### 4. Start the Application
 Launch the Streamlit web interface:
